@@ -1,0 +1,8 @@
+# 文件用途：集中定义 Git 对指定文件的文本及行尾处理规则。
+
+* text=auto eol=lf
+
+# 二进制资源保持原样
+*.jpg binary
+*.png binary
+*.ico binary

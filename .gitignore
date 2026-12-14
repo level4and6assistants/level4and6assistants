@@ -1,0 +1,33 @@
+# 文件用途：排除依赖、密钥、本机缓存和构建输出等文件。
+
+# 编辑器与本机工具
+.DS_Store
+Thumbs.db
+.workbuddy/
+*.miora
+
+# 应用密钥与本地状态
+.env
+.env.*
+!.env.example
+
+# 工具与生成输出
+*.log
+dist/
+build/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 私有资料与运行产物
+/本地私有/
+/12-本地运行/缓存/
+/12-本地运行/日志/
+/12-本地运行/构建产物/
+/12-本地运行/发布包/
+/12-本地运行/数据/
+/12-本地运行/验收产物/
